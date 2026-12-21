@@ -5,6 +5,7 @@
 
 - **저장소:** https://github.com/ones4u/celestial-k-oracle-app
 - **웹 미리보기 (같은 번들):** https://ones4u.github.io/celestial-k-oracle-app/ — 브라우저에서는 네이티브 광고 대신 안내 모달이 뜹니다.
+- **개인정보처리방침 공개 URL (Play Console 입력용):** https://ones4u.github.io/celestial-k-oracle-app/privacy.html (`store-assets/privacy-policy.md`를 `tools/make_privacy_page.py`로 변환)
 - **최신 빌드:** GitHub Actions `Build APK & AAB` (Artifacts: `celestial-k-oracle-app-apk`, `celestial-k-oracle-app-aab`), 로컬 사본 `dist/`
 
 | 항목 | 값 |
