@@ -19,7 +19,6 @@ import com.google.android.gms.ads.interstitial.InterstitialAd
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 import com.google.android.gms.ads.rewarded.RewardedAd
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback
-import com.google.android.ump.ConsentForm
 import com.google.android.ump.ConsentInformation
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
@@ -66,7 +65,7 @@ class AdManager(private val activity: Activity, private val adContainer: FrameLa
             activity,
             params,
             {
-                ConsentForm.loadAndShowConsentFormIfRequired(activity) { formError ->
+                UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) { formError ->
                     if (formError != null) Log.w(TAG, "Consent form: ${formError.message}")
                     if (consentInformation.canRequestAds()) {
                         startMobileAds()
