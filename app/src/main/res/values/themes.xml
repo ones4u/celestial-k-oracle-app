@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CelestialKOracle" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/cko_gold</item>
+        <item name="colorOnPrimary">@color/cko_on_gold</item>
+        <item name="colorPrimaryContainer">@color/cko_velvet</item>
+        <item name="colorOnPrimaryContainer">@color/cko_gold_light</item>
+        <item name="colorSecondary">@color/cko_gold_light</item>
+        <item name="colorOnSecondary">@color/cko_on_gold</item>
+        <item name="colorSecondaryContainer">@color/cko_velvet_2</item>
+        <item name="colorOnSecondaryContainer">@color/cko_gold_light</item>
+        <item name="android:colorBackground">@color/cko_void</item>
+        <item name="colorSurface">@color/cko_indigo</item>
+        <item name="colorSurfaceContainer">@color/cko_indigo</item>
+        <item name="colorOnSurface">@color/cko_text</item>
+        <item name="colorOnSurfaceVariant">@color/cko_muted</item>
+        <item name="colorOutline">@color/cko_gold_dark</item>
+        <item name="android:windowBackground">@color/cko_void</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/cko_text</item>
+        <item name="android:textColorSecondary">@color/cko_muted</item>
+    </style>
+
+    <style name="NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cko_velvet_2</item>
+    </style>
+</resources>

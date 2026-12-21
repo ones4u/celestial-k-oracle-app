@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keeps the WebView's local reading history (localStorage) across device backups. -->
+<full-backup-content>
+    <include domain="file" path="app_webview/" />
+</full-backup-content>

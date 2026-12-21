@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cko_void">#07060F</color>
+    <color name="cko_indigo">#0D0B22</color>
+    <color name="cko_velvet">#171338</color>
+    <color name="cko_velvet_2">#1E1846</color>
+    <color name="cko_gold">#D4AF6A</color>
+    <color name="cko_gold_light">#F2DDB0</color>
+    <color name="cko_gold_dark">#9C7A37</color>
+    <color name="cko_text">#EFE9F7</color>
+    <color name="cko_muted">#A7A1C4</color>
+    <color name="cko_on_gold">#20180A</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tarot"
+        android:icon="@drawable/ic_nav_tarot"
+        android:title="@string/nav_tarot" />
+    <item
+        android:id="@+id/nav_saju"
+        android:icon="@drawable/ic_nav_saju"
+        android:title="@string/nav_saju" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ic_nav_history"
+        android:title="@string/nav_history" />
+    <item
+        android:id="@+id/nav_about"
+        android:icon="@drawable/ic_nav_about"
+        android:title="@string/nav_about" />
+</menu>

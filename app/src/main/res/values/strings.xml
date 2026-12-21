@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Celestial K-Oracle</string>
+    <string name="toolbar_title">Celestial K-Oracle</string>
+    <string name="toolbar_subtitle">Tarot &amp; Korean Four Pillars</string>
+    <string name="nav_tarot">Tarot</string>
+    <string name="nav_saju">K-Saju</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+    <string name="ad_loading">Advertisement</string>
+</resources>

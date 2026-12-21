@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ============================================================
+     AdMob settings — the ONE file to edit before the public release
+    ============================================================
+     Values below are Google's official TEST IDs. They are safe for
+     development and pre-launch builds and never earn real money.
+
+     Before uploading the release to Google Play:
+       1. Create the app in AdMob (https://admob.google.com) and
+          paste its App ID into admob_app_id.
+       2. Create three ad units (Banner, Interstitial, Rewarded) and
+          paste their unit IDs into the three *_unit_id entries.
+       3. Rebuild and upload the new .aab.
+
+     Nothing else in the code needs to change.
+-->
+<resources>
+    <!-- Google official test App ID: ca-app-pub-3940256099942544~3347511713 -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+
+    <!-- Banner (anchored adaptive) — test unit ID -->
+    <string name="admob_banner_unit_id" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+
+    <!-- Interstitial (shown between readings, frequency-capped) — test unit ID -->
+    <string name="admob_interstitial_unit_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <!-- Rewarded (unlocks the 4th Outcome tarot card / Deep K-Saju reading) — test unit ID -->
+    <string name="admob_rewarded_unit_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+</resources>
