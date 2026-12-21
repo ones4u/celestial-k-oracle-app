@@ -35,3 +35,48 @@ jobs:
 
       - name: Make gradlew executable
         run: chmod +x ./gradlew
+
+      - name: Assemble debug APK
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Bundle release AAB
+        run: ./gradlew bundleRelease --no-daemon --stacktrace
+        env:
+          RELEASE_KEYSTORE_PATH: ${{ secrets.RELEASE_KEYSTORE_PATH }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+
+      - name: Collect build outputs
+        run: |
+          set -e
+          mkdir -p artifacts
+          cp app/build/outputs/apk/debug/app-debug.apk artifacts/celestial-k-oracle-app-1.0.0-debug.apk
+          cp app/build/outputs/bundle/release/app-release.aab artifacts/celestial-k-oracle-app-1.0.0-release.aab
+          ls -lh artifacts
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: celestial-k-oracle-app-apk
+          path: artifacts/*.apk
+          if-no-files-found: error
+
+      - name: Upload AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: celestial-k-oracle-app-aab
+          path: artifacts/*.aab
+          if-no-files-found: error
+
+      - name: Job summary
+        run: |
+          {
+            echo "## Celestial K-Oracle Android build"
+            echo ""
+            echo "| File | Size |"
+            echo "|---|---|"
+            for f in artifacts/*; do echo "| $(basename "$f") | $(du -h "$f" | cut -f1) |"; done
+            echo ""
+            echo "AdMob IDs live in \`app/src/main/res/values/admob.xml\` (currently Google test IDs)."
+          } >> "$GITHUB_STEP_SUMMARY"
