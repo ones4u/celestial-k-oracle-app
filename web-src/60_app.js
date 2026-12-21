@@ -383,7 +383,7 @@
       });
     }
     justPicked = null;
-    $("drawCount").textContent = String(picked.length);
+    $("drawCount").textContent = picked.length > 3 ? "3+1" : String(picked.length);
     for (var k = 0; k < 3; k++) {
       var pip = $("pip" + (k + 1));
       if (pip) pip.className = (k < picked.length ? "on" : "");
@@ -642,7 +642,7 @@
     if (unlock.deep) {
       var monthEl = SAJU_CALC.ganEl(tp.month.stem);
       var mRelKey = relationOf(dmEl, monthEl);
-      var mRel = DAILY.rel[mRelKey][lang] || DAILY.rel[mRelKey].en;
+      var mRel = DAILY.mrel[mRelKey][lang] || DAILY.mrel[mRelKey].en;
       var strengthText = (DAILY.strength[st.strong ? "strong" : "weak"][lang] || DAILY.strength[st.strong ? "strong" : "weak"].en)
         .replace("{n}", String(st.support)).replace("{total}", String(st.total));
       var monthPillarChars = SAJU_CALC.ganName(tp.month.stem) + SAJU_CALC.zhiName(tp.month.branch);

@@ -48,6 +48,48 @@ rel: {
     ko:{t:"규율과 책임", a:"규칙, 마감, 윗사람의 압박이 오늘 다가올 수 있어요. 자세는 차분하게, 해야 할 일을 먼저 하고, 남의 조급함은 남의 것으로 두세요."}
   }
 },
+mrel: {
+  peer: {
+    en:{t:"Allies and peers", a:"This month's stem runs in your own element: good for teamwork, partnerships and negotiations. Share credit generously and let allies match your pace."},
+    de:{t:"Verbündete und Gleichgesinnte", a:"Der Monatsstamm läuft in deinem eigenen Element: gut für Teamarbeit, Partnerschaften und Verhandlungen. Teile Anerkennung großzügig und lass Verbündete dein Tempo mitgehen."},
+    fr:{t:"Alliés et pairs", a:"Le pilier du mois est dans votre propre élément : bon pour le travail d'équipe, les partenariats et les négociations. Partagez le mérite et laissez vos alliés suivre votre rythme."},
+    nl:{t:"Bondgenoten en gelijken", a:"De maandstam loopt in je eigen element: goed voor teamwork, samenwerkingen en onderhandelingen. Deel de eer gul en laat bondgenoten je tempo volgen."},
+    es:{t:"Aliados e iguales", a:"El pilar del mes corre en tu propio elemento: bueno para el trabajo en equipo, las alianzas y las negociaciones. Comparte el mérito y deja que tus aliados sigan tu ritmo."},
+    ko:{t:"동료와 협력", a:"이달의 월간이 내 오행과 같아요. 팀워크, 동업, 협상에 좋은 달이에요. 공을 너그럽게 나누고 동료가 내 속도에 맞추게 해 보세요."}
+  },
+  resource: {
+    en:{t:"Support and recovery", a:"A month that feeds you: rest, study, ask for help, or return to a teacher or routine that steadies you. Say yes to what refills your energy."},
+    de:{t:"Unterstützung und Erholung", a:"Ein Monat, der dich nährt: Ruhe dich aus, lerne, bitte um Hilfe oder kehre zu einem Lehrer oder einer Routine zurück, die dich stabilisiert. Sag ja zu dem, was deine Kraft auffüllt."},
+    fr:{t:"Soutien et récupération", a:"Un mois qui vous nourrit : reposez-vous, étudiez, demandez de l'aide ou revenez vers un maître ou une routine qui vous stabilise. Dites oui à ce qui remplit votre énergie."},
+    nl:{t:"Steun en herstel", a:"Een maand die je voedt: rust uit, studeer, vraag om hulp of keer terug naar een leraar of routine die je stabiliseert. Zeg ja tegen wat je energie aanvult."},
+    es:{t:"Apoyo y recuperación", a:"Un mes que te alimenta: descansa, estudia, pide ayuda o vuelve a un maestro o a una rutina que te estabilice. Di que sí a lo que recarga tu energía."},
+    ko:{t:"지지와 회복", a:"나를 채워 주는 달이에요. 쉬고, 공부하고, 도움을 청하거나 나를 다잡아 주는 스승이나 루틴으로 돌아가세요. 기운을 채워 주는 일에 '네'라고 말해 보세요."}
+  },
+  output: {
+    en:{t:"Expression and output", a:"Your ideas want to leave your head this month. Speak, write, show your work or make something — keep an eye on energy and avoid over-promising."},
+    de:{t:"Ausdruck und Ergebnis", a:"Deine Ideen wollen diesen Monat aus dem Kopf. Sprich, schreib, zeig deine Arbeit oder mach etwas — behalte deine Kraft im Blick und versprich nicht zu viel."},
+    fr:{t:"Expression et production", a:"Vos idées veulent sortir ce mois-ci. Parlez, écrivez, montrez votre travail ou créez quelque chose — surveillez votre énergie et évitez de trop promettre."},
+    nl:{t:"Expressie en output", a:"Je ideeën willen deze maand je hoofd uit. Spreek, schrijf, laat je werk zien of maak iets — houd je energie in de gaten en beloof niet te veel."},
+    es:{t:"Expresión y producción", a:"Tus ideas quieren salir de tu cabeza este mes. Habla, escribe, muestra tu trabajo o crea algo, vigila tu energía y evita prometer de más."},
+    ko:{t:"표현과 산출", a:"아이디어가 이 달에 머리 밖으로 나가고 싶어 해요. 말하고, 쓰고, 작업을 보여 주거나 무언가를 만드세요. 기운을 살피고 과한 약속은 피하세요."}
+  },
+  wealth: {
+    en:{t:"Practical gains", a:"A grounded month for money and practical results: budgets, invoices, negotiations and clearing small tasks. Choose one concrete thing and finish it."},
+    de:{t:"Praktische Gewinne", a:"Ein geerdeter Monat für Geld und praktische Ergebnisse: Budgets, Rechnungen, Verhandlungen und kleine Aufgaben abhaken. Wähle eine konkrete Sache und bring sie zu Ende."},
+    fr:{t:"Gains concrets", a:"Un mois ancré pour l'argent et les résultats pratiques : budgets, factures, négociations et petites tâches à solder. Choisissez une chose concrète et terminez-la."},
+    nl:{t:"Praktische winst", a:"Een geaarde maand voor geld en praktische resultaten: budgetten, facturen, onderhandelingen en kleine taken afvinken. Kies één concreet ding en maak het af."},
+    es:{t:"Ganancias prácticas", a:"Un mes con los pies en la tierra para el dinero y los resultados prácticos: presupuestos, facturas, negociaciones y tareas pequeñas por cerrar. Elige una cosa concreta y termínala."},
+    ko:{t:"실질적인 성과", a:"돈과 실무에 발이 잘 붙는 달이에요. 예산, 청구서, 협상, 밀린 작은 일 정리에 좋아요. 구체적인 한 가지를 골라 끝내세요."}
+  },
+  pressure: {
+    en:{t:"Discipline and duty", a:"Rules, deadlines or authority may press on you this month. Keep your posture calm, do the required thing first, and let other people's urgency stay theirs."},
+    de:{t:"Disziplin und Pflicht", a:"Regeln, Fristen oder Autorität können diesen Monat auf dich drücken. Bleib aufrecht und ruhig, erledige zuerst das Geforderte und lass die Eile anderer deren Eile bleiben."},
+    fr:{t:"Discipline et devoir", a:"Règles, délais ou autorité peuvent peser sur vous ce mois-ci. Gardez une posture calme, faites d'abord ce qui est requis et laissez l'urgence des autres leur appartenir."},
+    nl:{t:"Discipline en plicht", a:"Regels, deadlines of gezag kunnen deze maand op je drukken. Houd je houding rustig, doe eerst wat verplicht is en laat de haast van anderen hun eigen haast blijven."},
+    es:{t:"Disciplina y deber", a:"Reglas, plazos o autoridad pueden presionarte este mes. Mantén la calma, haz primero lo que se requiere y deja que la urgencia de los demás siga siendo suya."},
+    ko:{t:"규율과 책임", a:"규칙, 마감, 윗사람의 압박이 이 달에 다가올 수 있어요. 자세는 차분하게, 해야 할 일을 먼저 하고, 남의 조급함은 남의 것으로 두세요."}
+  }
+},
 strength: {
   strong: {
     en:"Your day master is strong: the elements that feed it make up half or more of your chart. You can carry a lot, and you recover best by giving energy out — speaking, building, releasing. Be careful not to run so self-sufficiently that you stop listening.",
